@@ -7,10 +7,8 @@ ROVA Afval laat op je AWTRIX-display zien wanneer je welke afvalcontainer aan de
 
 📸 Bekijk het in actie
 
-![ROVA Afval]([https://voorbeeld.nl/rova-afval.gif](https://tweakers.net/i/TO3h3KwWggAiLaQ0oC5dRPD3AlA=/fit-in/4000x4000/filters:no_upscale():gifsicle():strip_exif()/f/image/eiHsUHIdhV2WOKuONWnuQJQl.gif?f=user_large))
-![ROVA Afval]([https://voorbeeld.nl/rova-afval.gif](https://tweakers.net/i/hLb8NqWBuYv0gGnDmCLcVdvvndE=/fit-in/4000x4000/filters:no_upscale():gifsicle():strip_exif()/f/image/iMBHeT9A4mN5XI4RHrs82tzD.gif?f=user_large))
-![ROVA Afval]([https://voorbeeld.nl/rova-afval.gif](https://tweakers.net/i/Mbj1Opo8bhDe9kTpm9Smt2_9uXM=/fit-in/4000x4000/filters:no_upscale():gifsicle():strip_exif()/f/image/RsHo3EtGsc95qtKpZ6RNizLu.gif?f=user_large))
-![ROVA Afval]([https://voorbeeld.nl/rova-afval.gif](https://tweakers.net/i/xHBg-vPWPmgzsnoNog3AREXcUck=/fit-in/4000x4000/filters:no_upscale():gifsicle():strip_exif()/f/image/yz3QzQ1wF3K85eeRNzGz2lWJ.gif?f=user_large))
+![ROVA Afval]([https://tweakers.net/i/Mbj1Opo8bhDe9kTpm9Smt2_9uXM=/fit-in/4000x4000/filters:no_upscale():gifsicle():strip_exif()/f/image/RsHo3EtGsc95qtKpZ6RNizLu.gif))
+
 
 ✨ Functionaliteiten
 🔄 Automatisch ophalen: Elke 3 uur worden de afvalophaalmomenten voor jouw adres opgehaald bij ROVA.
